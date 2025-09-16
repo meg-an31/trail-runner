@@ -171,6 +171,7 @@ const targetToResponse = async (target) => {
 
 self.addEventListener("fetch", async (event) => {
   const url = new URL(event.request.url)
+  console.log(url);
 
   if (url.origin === location.origin) {
     event.respondWith(
